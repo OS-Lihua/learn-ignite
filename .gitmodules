@@ -1,0 +1,10 @@
+[submodule "example"]
+	path = example
+	url = git@github.com:OS-Lihua/learn-ignite-example.git
+[submodule "nomodule"]
+	path = nomodule
+	url = git@github.com:OS-Lihua/learn-ignite-nomodule.git
+[submodule "hello"]
+	path = hello
+	url = git@github.com:OS-Lihua/learn-ignite-hello.git
+
